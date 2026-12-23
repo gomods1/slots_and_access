@@ -29,7 +29,7 @@ Ticked only when exercised in the running game.
 - [ ] Gamepad
 
 ## 7. Release
-- [ ] Repository, installer and first release
+- [x] Repository, installer and first release (0.1.0)
 
 ## Ideas, to decide with the user
 - A tick while a wheel spins, one tone per kind of symbol, so that a stop can be timed. The wheels turn at 500 degrees per second, about 11 symbols
