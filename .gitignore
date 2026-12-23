@@ -1,0 +1,12 @@
+# The game's code, texts and art: copyrighted reference material, never committed or shipped.
+/re/
+/shots/
+# Third-party downloads (prism.dll, the BepInEx zip) and build output.
+/vendor/
+/release/
+/dist/
+bin/
+obj/
+__pycache__/
+*.pyc
+/tools/.game_pid
