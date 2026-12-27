@@ -32,7 +32,7 @@ In a run:
 - P: your health, shield and coins. E: the enemy and its next action. R: the wheels. M: coins and chips. Ctrl+Up after them reads more.
 
 On a gamepad: D-pad or left stick, A, B, the shoulder buttons for sections, View for help, X for you, Y for the enemy, the right trigger for the wheels,
-and the left trigger held with the D-pad for the lists. The gamepad has not been tested yet.
+and the left trigger held with the D-pad for the lists.
 
 ## Skill checks
 
